@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "category": "agriculture",
+    "description": "Direct income support of Rs 6000 per year to small and marginal farmers in three equal installments.",
+    "eligibility": "Small and marginal farmers with cultivable land up to 2 hectares. Must be Indian citizen.",
+    "benefits": "Rs 6000 per year directly to bank account in 3 installments of Rs 2000 each.",
+    "how_to_apply": "Visit nearest Common Service Centre (CSC) or apply online at pmkisan.gov.in with Aadhaar card and land records.",
+    "documents": ["Aadhaar card", "Land ownership documents", "Bank account details"],
+    "language_hi": "पीएम किसान योजना में किसानों को हर साल 6000 रुपये मिलते हैं।",
+    "language_ta": "PM கிசான் திட்டத்தில் விவசாயிகளுக்கு ஆண்டுக்கு 6000 ரூபாய் கிடைக்கும்."
+  },
+  {
+    "id": "ayushman-bharat",
+    "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "category": "healthcare",
+    "description": "Health insurance scheme providing coverage up to Rs 5 lakh per family per year for secondary and tertiary hospitalization.",
+    "eligibility": "Poor and vulnerable families as per SECC 2011 data. No age or family size limit.",
+    "benefits": "Free hospital treatment up to Rs 5 lakh per year at empanelled hospitals across India.",
+    "how_to_apply": "Check eligibility at pmjay.gov.in or call 14555. Visit nearest empanelled hospital with Aadhaar card.",
+    "documents": ["Aadhaar card", "Ration card", "SECC eligibility proof"],
+    "language_hi": "आयुष्मान भारत में 5 लाख रुपये तक का मुफ्त इलाज मिलता है।",
+    "language_ta": "ஆயுஷ்மான் பாரத் திட்டத்தில் 5 லட்சம் ரூபாய் வரை இலவச சிகிச்சை கிடைக்கும்."
+  },
+  {
+    "id": "ujjwala-yojana",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "category": "welfare",
+    "description": "Free LPG gas connection to women from Below Poverty Line households to replace traditional cooking fuels.",
+    "eligibility": "Women from BPL households, SC/ST families, forest dwellers, most backward classes.",
+    "benefits": "Free LPG connection with first refill and stove. Subsidized refills thereafter.",
+    "how_to_apply": "Visit nearest LPG distributor with BPL ration card and Aadhaar. Apply at pmuy.gov.in.",
+    "documents": ["BPL ration card", "Aadhaar card", "Bank account details", "Passport photo"],
+    "language_hi": "उज्ज्वला योजना में गरीब महिलाओं को मुफ्त गैस कनेक्शन मिलता है।",
+    "language_ta": "உஜ்வலா திட்டத்தில் ஏழை பெண்களுக்கு இலவச கேஸ் இணைப்பு கிடைக்கும்."
+  },
+  {
+    "id": "pm-awas-yojana",
+    "name": "Pradhan Mantri Awas Yojana (PMAY)",
+    "category": "housing",
+    "description": "Housing for All scheme providing financial assistance to build or buy affordable homes.",
+    "eligibility": "EWS (income up to 3 lakh), LIG (3-6 lakh), MIG-I (6-12 lakh), MIG-II (12-18 lakh) categories.",
+    "benefits": "Subsidy of Rs 1.5 lakh to 2.67 lakh on home loan interest depending on income category.",
+    "how_to_apply": "Apply at pmaymis.gov.in or visit nearest bank or Common Service Centre.",
+    "documents": ["Aadhaar card", "Income certificate", "Property documents", "Bank account"],
+    "language_hi": "पीएम आवास योजना में घर बनाने के लिए सब्सिडी मिलती है।",
+    "language_ta": "PM ஆவாஸ் திட்டத்தில் வீடு கட்ட மானியம் கிடைக்கும்."
+  },
+  {
+    "id": "jan-dhan-yojana",
+    "name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "category": "finance",
+    "description": "Financial inclusion scheme providing zero-balance bank accounts with RuPay debit card and insurance.",
+    "eligibility": "Any Indian citizen above 10 years without a bank account.",
+    "benefits": "Zero balance account, RuPay debit card, Rs 1 lakh accident insurance, Rs 30,000 life insurance, overdraft up to Rs 10,000.",
+    "how_to_apply": "Visit any bank branch or Business Correspondent with Aadhaar card and one photo.",
+    "documents": ["Aadhaar card", "One passport photo"],
+    "language_hi": "जन धन योजना में बिना पैसे के बैंक खाता खुलता है।",
+    "language_ta": "ஜன் தன் திட்டத்தில் பணம் இல்லாமல் வங்கி கணக்கு திறக்கலாம்."
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "name": "Sukanya Samriddhi Yojana",
+    "category": "education-finance",
+    "description": "Small savings scheme for girl child education and marriage expenses with high interest rate.",
+    "eligibility": "Girl child below 10 years of age. Account opened by parents or guardian.",
+    "benefits": "High interest rate (currently 8.2%), tax benefits under 80C, maturity after 21 years.",
+    "how_to_apply": "Open account at any post office or authorized bank with birth certificate and Aadhaar.",
+    "documents": ["Girl child birth certificate", "Parent Aadhaar", "Address proof"],
+    "language_hi": "सुकन्या समृद्धि में बेटी के लिए बचत खाता खुलता है।",
+    "language_ta": "சுகன்யா சம்ருத்தி திட்டத்தில் பெண் குழந்தைக்கு சேமிப்பு கணக்கு திறக்கலாம்."
+  },
+  {
+    "id": "pm-mudra",
+    "name": "Pradhan Mantri MUDRA Yojana",
+    "category": "business",
+    "description": "Loans for small businesses and entrepreneurs without collateral under three categories.",
+    "eligibility": "Non-corporate, non-farm small/micro enterprises. Any Indian citizen with business plan.",
+    "benefits": "Shishu: up to Rs 50,000 | Kishore: Rs 50,000 to 5 lakh | Tarun: Rs 5 lakh to 10 lakh. No collateral needed.",
+    "how_to_apply": "Apply at any bank, MFI, or NBFC. Online at mudra.org.in. Need business plan.",
+    "documents": ["Aadhaar card", "Business plan", "Address proof", "Caste certificate if applicable"],
+    "language_hi": "मुद्रा योजना में छोटे व्यापार के लिए 10 लाख तक का लोन मिलता है।",
+    "language_ta": "முத்ரா திட்டத்தில் சிறு தொழிலுக்கு 10 லட்சம் வரை கடன் கிடைக்கும்."
+  },
+  {
+    "id": "ration-card",
+    "name": "National Food Security Act - Ration Card",
+    "category": "food",
+    "description": "Subsidized food grains (rice, wheat, sugar) through Public Distribution System for poor families.",
+    "eligibility": "BPL families, Antyodaya Anna Yojana (AAY) families - poorest of poor.",
+    "benefits": "AAY: 35 kg food grains per month at Rs 2/kg wheat and Rs 3/kg rice. BPL: 5 kg per person per month.",
+    "how_to_apply": "Apply at nearest ration office or tehsil with income certificate and Aadhaar.",
+    "documents": ["Aadhaar card", "Income certificate", "Address proof", "Family photo"],
+    "language_hi": "राशन कार्ड से सस्ते दाम पर अनाज मिलता है।",
+    "language_ta": "ரேஷன் கார்டு மூலம் மலிவு விலையில் உணவு தானியங்கள் கிடைக்கும்."
+  }
+]
